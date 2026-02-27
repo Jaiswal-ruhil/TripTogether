@@ -1,0 +1,42 @@
+1. NO LOGIN REQUIRES use mobile number to create an account and start using the app immediately
+2. CREATE a group of friends each friend has a name and a profile picture
+3. allow to add document relates to each person or group of friends
+4. SHARE documents with friends or groups of friends
+5. VIEW shared documents in a feed or timeline format
+6. COMMENT on shared documents to engage with friends and provide feedback 
+7. NOTIFICATIONS to alert users when a document is shared with them or when someone comments on their shared documents
+8. SEARCH functionality to find specific documents or friends within the app
+9. ORGANIZE documents into folders or categories for easy access and management
+10. SYNC documents across devices to ensure users can access their files from anywhere
+11. OFFLINE ACCESS to documents so users can view and edit them without an internet connection
+12. INTEGRATION with cloud storage services (e.g., Google Drive, Dropbox) to allow users to import and export documents easily
+13. TRIP PLANNING features to help users organize and share travel plans with friends, including itinerary creation and packing lists
+14. EVENT PLANNING features to help users organize and share event details with friends, including agenda creation and guest lists.
+15. USER PROFILES that allow users to customize their profile with a name, profile picture, and other personal information
+16. FRIEND MANAGEMENT to allow users to add, remove, and manage their friends within the app
+17. GROUP MANAGEMENT to allow users to create, edit, and manage groups of friends within the app
+18. DOCUMENT MANAGEMENT to allow users to create, edit, delete, and organize their documents within the app
+19. COMMENT MANAGEMENT to allow users to create, edit, delete, and manage comments on shared documents
+20. NOTIFICATION MANAGEMENT to allow users to view, manage, and clear their notifications within the app
+21. SEARCH FUNCTIONALITY to allow users to search for specific documents, friends, or groups within the app
+22. OFFLINE ACCESS to allow users to view and edit their documents without an internet connection
+23. location SHARING to allow users to share their current location with friends or groups of friends, especially useful for trip and event planning
+24. REAL-TIME COLLABORATION to allow multiple users to edit a document simultaneously and see each other's changes in real-time
+25. VERSION CONTROL to allow users to track changes made to documents and revert to previous versions if needed
+26. ACTIVITY LOG to allow users to see a history of their actions and interactions within the app, such as document edits, comments, and friend interactions
+27. ANALYTICS to provide insights into user behavior, such as which documents are most popular, how users are interacting with the app, and trends in document sharing and commenting.
+28. checklist feature to allow users to create and manage checklists for trips, events, or general tasks, which can be shared with friends or groups of friends.
+29. REMINDER feature to allow users to set reminders for important dates, such as trip departure times or event start times, and receive notifications when the reminder is due.
+
+
+
+Entities
+1. User: Represents an individual user of the app, identified by their mobile number. Each user has a profile with a name and profile picture.
+2. Friend: Represents a connection between users. Each friend has a name and profile picture, and can be part of a group of friends.
+3. Group: Represents a collection of friends. Each group has a name and can contain multiple friends.
+4. Document: Represents a file that can be shared among users and groups. Each document has a title, content, and metadata such as the date it was created and the user who shared it.
+5. Comment: Represents feedback or discussion related to a shared document. Each comment has content, the user who made the comment, and the document it is associated with.
+6. Notification: Represents an alert for users when a document is shared with them or when someone comments on their shared documents. Each notification has a type, content, and the user it is associated with.
+7. Folder: Represents a container for organizing documents. Each folder has a name and can contain multiple documents.
+8. Trip: Represents a planned journey or outing that users can create and share with friends. Each trip has a name, description, date, and associated documents (e.g., itinerary, packing list).
+9. Event: Represents a specific occasion or gathering that users can create and share with friends. Each event has a name, description, date, and associated documents (e.g., agenda, guest list).

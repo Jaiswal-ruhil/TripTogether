@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "TripTogether",
+    "slug": "trip-together-chat",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.triptogether.chat"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.triptogether.chat",
+      "permissions": [
+        "INTERNET",
+        "RECEIVE_SMS",
+        "READ_SMS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "triptogether",
+    "orientation": "portrait"
+  }
+}
